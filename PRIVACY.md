@@ -2,7 +2,7 @@
 
 Effective 18 December 2026, for version 0.1.0.
 
-Crave2Save is developed and published by Raffaele Mangiacasale, who is responsible for this policy. Contact: samjanny@gmail.com.
+Crave2Save is developed and published by Altrove Labs, which is responsible for this policy. Contact: support@altrovelabs.net.
 
 Crave2Save stores your journal on your Android device. It requires no account. The application contains no advertising, analytics or crash-reporting service.
 
@@ -30,4 +30,4 @@ Your data stays on this device until you delete it, clear app storage or uninsta
 
 ## Contact and changes
 
-For privacy questions, write to Raffaele Mangiacasale at samjanny@gmail.com. A changed policy will be published at the same address with a new effective date.
+For privacy questions, write to Altrove Labs at support@altrovelabs.net. A changed policy will be published at the same address with a new effective date.
